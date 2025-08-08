@@ -1,4 +1,4 @@
-#commands
+# commands
 
 - First Open Anaconda Prompt and SET THE ROUTE - backend/src
 - Then Run uvicorn main:app --reload
