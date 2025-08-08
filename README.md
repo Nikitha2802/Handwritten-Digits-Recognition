@@ -1,3 +1,15 @@
+#commands
+
+- First Open Anaconda Prompt and SET THE ROUTE - backend/src
+Then Run uvicorn main:app --reload
+
+-Then Open 2nd Anaconda Prompt and SET THE ROUTE - frontend/src
+Then run the following commands
+
+  - set URL_BACKEND=(PAste Previous anaconda prompt port link (ex: https://127.0.0.1:8000))
+
+  -  streamlit run app.py
+
 # Prototyping a ML Application with Streamlit, FastAPI and Hugging Face
 
 - [Prototyping a ML Application with Streamlit, FastAPI and Hugging Face](#prototyping-a-ml-application-with-streamlit-fastapi-and-hugging-face)
